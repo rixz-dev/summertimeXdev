@@ -1,0 +1,12 @@
+{
+  "name": "summertimeXdev-music",
+  "version": "1.0.0",
+  "description": "Music daemon for summertimeXdev — no npm deps needed",
+  "main": "music.js",
+  "scripts": {
+    "music": "node music.js ./music"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
